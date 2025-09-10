@@ -1,2 +1,7 @@
 welcome to git
+<<<<<<< HEAD
 this line is from main branch
+=======
+Learning git basics
+Update hello.txt with learning message
+>>>>>>> conflict-branch
